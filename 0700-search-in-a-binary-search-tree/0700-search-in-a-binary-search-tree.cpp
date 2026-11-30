@@ -17,13 +17,13 @@ public:
     TreeNode* searchBST(TreeNode* root, int val) {
 
         if(root == NULL){
-            return root;
+            return NULL;
         }
 
         if(root->val == val){
 
             ans = root;
-            return root; 
+            return ans; 
         }
 
 
