@@ -451,6 +451,7 @@
 | [0705-design-hashset](https://github.com/BhushanMalviya02/LeetCode/tree/master/0705-design-hashset) |
 | [0725-split-linked-list-in-parts](https://github.com/BhushanMalviya02/LeetCode/tree/master/0725-split-linked-list-in-parts) |
 | [0876-middle-of-the-linked-list](https://github.com/BhushanMalviya02/LeetCode/tree/master/0876-middle-of-the-linked-list) |
+| [1367-linked-list-in-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/1367-linked-list-in-binary-tree) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/BhushanMalviya02/LeetCode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 ## Recursion
 |  |
@@ -504,6 +505,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/BhushanMalviya02/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0951-flip-equivalent-binary-trees](https://github.com/BhushanMalviya02/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
+| [1367-linked-list-in-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/1367-linked-list-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -514,6 +516,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/BhushanMalviya02/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0951-flip-equivalent-binary-trees](https://github.com/BhushanMalviya02/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
+| [1367-linked-list-in-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/1367-linked-list-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -527,6 +530,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/BhushanMalviya02/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0951-flip-equivalent-binary-trees](https://github.com/BhushanMalviya02/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
+| [1367-linked-list-in-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/1367-linked-list-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
