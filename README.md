@@ -166,6 +166,7 @@
 | [0925-long-pressed-name](https://github.com/BhushanMalviya02/LeetCode/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/BhushanMalviya02/LeetCode/tree/master/1721-swapping-nodes-in-a-linked-list) |
+| [3884-first-matching-character-from-both-ends](https://github.com/BhushanMalviya02/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Quicksort
 |  |
 | ------- |
@@ -353,6 +354,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/BhushanMalviya02/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2942-find-words-containing-character](https://github.com/BhushanMalviya02/LeetCode/tree/master/2942-find-words-containing-character) |
 | [3498-reverse-degree-of-a-string](https://github.com/BhushanMalviya02/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/BhushanMalviya02/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Counting Sort
 |  |
 | ------- |
