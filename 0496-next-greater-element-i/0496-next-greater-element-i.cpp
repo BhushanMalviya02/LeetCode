@@ -4,19 +4,19 @@ public:
         vector<int>res(nums1.size(),-1);
         for(int i =0;i< nums1.size();i++){
             bool mark = false;
-            bool updated = false;
+            // bool updated = false;
             for(int j =0;j<nums2.size();j++){
 
                 if(nums1[i] == nums2[j]){
                     mark = true;
                 }
 
-                if(mark and nums2[j] > nums1[i] and updated == false){
+                if(mark and nums2[j] > nums1[i] ){
                     
 
                     res[i] = nums2[j];
-                    updated = true;
-                    // break;
+                    // updated = true;
+                    break;
                 }
             }
         }
