@@ -12,7 +12,7 @@
 class Solution {
 public:
 
-    TreeNode* helper(vector<int>&nums,int start,int end ,unordered_map<int,int>&pos){
+    TreeNode* helper(vector<int>&nums,int start,int end){
 
 
         if(start> end){
@@ -20,10 +20,15 @@ public:
         }
 
         // int curr = rev[preidx];
-        int maxx = INT_MIN;
-        for(int i =start;i<=end;i++){
+        // int maxx = nums[start];
+        int id = start;
+        for(int i =start+1;i<=end;i++){
 
-            maxx = max(maxx,nums[i]);
+            // maxx = max(maxx,nums[i]);
+
+            if(nums[i] > nums[id]){
+                id = i;
+            }
         }
 
         
@@ -31,22 +36,22 @@ public:
         // preidx--;
 
 // cout<<"yo";
-        TreeNode* root = new TreeNode(maxx);
-        int id = pos[maxx];
+        TreeNode* root = new TreeNode(nums[id]);
+        // int id = pos[maxx];
 
-        root->left = helper(nums,start,id-1,pos);
-        root->right = helper(nums,id+1,end,pos);
+        root->left = helper(nums,start,id-1);
+        root->right = helper(nums,id+1,end);
         return root;
 
     }
 
     TreeNode* constructMaximumBinaryTree(vector<int>& nums) {
 
-        unordered_map<int,int>pos;
+        // unordered_map<int,int>pos;
 
-        for(int i=0;i<nums.size();i++){
-            pos[nums[i]] = i;
-        }
+        // for(int i=0;i<nums.size();i++){
+        //     pos[nums[i]] = i;
+        // }
 
         // vector<int>rev(nums.begin(),nums.end());
         // sort(rev.begin(),rev.end());
@@ -54,7 +59,7 @@ public:
         // int preidx = nums.size()-1;
 
         // return helper(nums,rev,preidx,0,rev.size(),pos);
-        return helper(nums,0,nums.size()-1,pos);
+        return helper(nums,0,nums.size()-1);
         
         
     }
