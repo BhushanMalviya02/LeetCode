@@ -48,6 +48,7 @@
 | [0630-course-schedule-iii](https://github.com/BhushanMalviya02/LeetCode/tree/master/0630-course-schedule-iii) |
 | [0643-maximum-average-subarray-i](https://github.com/BhushanMalviya02/LeetCode/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/BhushanMalviya02/LeetCode/tree/master/0645-set-mismatch) |
+| [0654-maximum-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0654-maximum-binary-tree) |
 | [0658-find-k-closest-elements](https://github.com/BhushanMalviya02/LeetCode/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/BhushanMalviya02/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0704-binary-search](https://github.com/BhushanMalviya02/LeetCode/tree/master/0704-binary-search) |
@@ -210,6 +211,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/BhushanMalviya02/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/BhushanMalviya02/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/BhushanMalviya02/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0654-maximum-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0654-maximum-binary-tree) |
 | [0844-backspace-string-compare](https://github.com/BhushanMalviya02/LeetCode/tree/master/0844-backspace-string-compare) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/BhushanMalviya02/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
@@ -217,6 +219,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/BhushanMalviya02/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0496-next-greater-element-i](https://github.com/BhushanMalviya02/LeetCode/tree/master/0496-next-greater-element-i) |
+| [0654-maximum-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0654-maximum-binary-tree) |
 ## Binary Search
 |  |
 | ------- |
@@ -343,6 +346,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/BhushanMalviya02/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/BhushanMalviya02/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0654-maximum-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0654-maximum-binary-tree) |
 | [0973-k-closest-points-to-origin](https://github.com/BhushanMalviya02/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 ## Matrix
 |  |
@@ -546,6 +550,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/BhushanMalviya02/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0654-maximum-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0654-maximum-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0951-flip-equivalent-binary-trees](https://github.com/BhushanMalviya02/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -592,6 +597,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/BhushanMalviya02/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0654-maximum-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0654-maximum-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0951-flip-equivalent-binary-trees](https://github.com/BhushanMalviya02/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -630,4 +636,8 @@
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+## Cartesian Tree
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0654-maximum-binary-tree) |
 <!---LeetCode Topics End-->
