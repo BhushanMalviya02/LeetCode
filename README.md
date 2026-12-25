@@ -63,6 +63,7 @@
 | [0875-koko-eating-bananas](https://github.com/BhushanMalviya02/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0973-k-closest-points-to-origin](https://github.com/BhushanMalviya02/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [0977-squares-of-a-sorted-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [0994-rotting-oranges](https://github.com/BhushanMalviya02/LeetCode/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/BhushanMalviya02/LeetCode/tree/master/1046-last-stone-weight) |
 | [1051-height-checker](https://github.com/BhushanMalviya02/LeetCode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/1122-relative-sort-array) |
@@ -359,6 +360,7 @@
 | [0766-toeplitz-matrix](https://github.com/BhushanMalviya02/LeetCode/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/BhushanMalviya02/LeetCode/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/BhushanMalviya02/LeetCode/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/BhushanMalviya02/LeetCode/tree/master/0994-rotting-oranges) |
 | [1572-matrix-diagonal-sum](https://github.com/BhushanMalviya02/LeetCode/tree/master/1572-matrix-diagonal-sum) |
 ## String
 |  |
@@ -617,6 +619,7 @@
 | [0200-number-of-islands](https://github.com/BhushanMalviya02/LeetCode/tree/master/0200-number-of-islands) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/BhushanMalviya02/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/BhushanMalviya02/LeetCode/tree/master/0994-rotting-oranges) |
 ## Binary Lifting
 |  |
 | ------- |
