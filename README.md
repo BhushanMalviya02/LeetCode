@@ -584,6 +584,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/BhushanMalviya02/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0951-flip-equivalent-binary-trees](https://github.com/BhushanMalviya02/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [1367-linked-list-in-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/1367-linked-list-in-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/BhushanMalviya02/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -626,6 +627,7 @@
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/BhushanMalviya02/LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/BhushanMalviya02/LeetCode/tree/master/0994-rotting-oranges) |
+| [1971-find-if-path-exists-in-graph](https://github.com/BhushanMalviya02/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -658,8 +660,10 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/BhushanMalviya02/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/BhushanMalviya02/LeetCode/tree/master/0547-number-of-provinces) |
+| [1971-find-if-path-exists-in-graph](https://github.com/BhushanMalviya02/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/BhushanMalviya02/LeetCode/tree/master/0547-number-of-provinces) |
+| [1971-find-if-path-exists-in-graph](https://github.com/BhushanMalviya02/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
