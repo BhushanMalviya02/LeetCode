@@ -85,6 +85,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/BhushanMalviya02/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/BhushanMalviya02/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/BhushanMalviya02/LeetCode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/BhushanMalviya02/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/BhushanMalviya02/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3925-concatenate-array-with-reverse](https://github.com/BhushanMalviya02/LeetCode/tree/master/3925-concatenate-array-with-reverse) |
 | [3978-unique-middle-element](https://github.com/BhushanMalviya02/LeetCode/tree/master/3978-unique-middle-element) |
@@ -120,6 +121,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/BhushanMalviya02/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/BhushanMalviya02/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/BhushanMalviya02/LeetCode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/BhushanMalviya02/LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -152,6 +154,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/BhushanMalviya02/LeetCode/tree/master/3536-maximum-product-of-two-digits) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/BhushanMalviya02/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3731-find-missing-elements](https://github.com/BhushanMalviya02/LeetCode/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/BhushanMalviya02/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/BhushanMalviya02/LeetCode/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Two Pointers
 |  |
@@ -279,6 +282,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/BhushanMalviya02/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/BhushanMalviya02/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/BhushanMalviya02/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/BhushanMalviya02/LeetCode/tree/master/3842-toggle-light-bulbs) |
 | [3925-concatenate-array-with-reverse](https://github.com/BhushanMalviya02/LeetCode/tree/master/3925-concatenate-array-with-reverse) |
 ## Math
 |  |
