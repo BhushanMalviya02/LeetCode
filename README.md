@@ -74,6 +74,7 @@
 | [1470-shuffle-the-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/1470-shuffle-the-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/BhushanMalviya02/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
 | [1572-matrix-diagonal-sum](https://github.com/BhushanMalviya02/LeetCode/tree/master/1572-matrix-diagonal-sum) |
+| [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/BhushanMalviya02/LeetCode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -246,6 +247,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0875-koko-eating-bananas](https://github.com/BhushanMalviya02/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [1552-magnetic-force-between-two-balls](https://github.com/BhushanMalviya02/LeetCode/tree/master/1552-magnetic-force-between-two-balls) |
+| [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/BhushanMalviya02/LeetCode/tree/master/4056-number-of-intersecting-interval-pairs-i) |
 ## Bit Manipulation
@@ -337,6 +339,7 @@
 | [0871-minimum-number-of-refueling-stops](https://github.com/BhushanMalviya02/LeetCode/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/BhushanMalviya02/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/BhushanMalviya02/LeetCode/tree/master/1046-last-stone-weight) |
+| [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -371,6 +374,7 @@
 | [0867-transpose-matrix](https://github.com/BhushanMalviya02/LeetCode/tree/master/0867-transpose-matrix) |
 | [0994-rotting-oranges](https://github.com/BhushanMalviya02/LeetCode/tree/master/0994-rotting-oranges) |
 | [1572-matrix-diagonal-sum](https://github.com/BhushanMalviya02/LeetCode/tree/master/1572-matrix-diagonal-sum) |
+| [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
 ## String
 |  |
 | ------- |
@@ -593,6 +597,7 @@
 | [0785-is-graph-bipartite](https://github.com/BhushanMalviya02/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0951-flip-equivalent-binary-trees](https://github.com/BhushanMalviya02/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [1367-linked-list-in-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/1367-linked-list-in-binary-tree) |
+| [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/BhushanMalviya02/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
@@ -639,6 +644,7 @@
 | [0785-is-graph-bipartite](https://github.com/BhushanMalviya02/LeetCode/tree/master/0785-is-graph-bipartite) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/BhushanMalviya02/LeetCode/tree/master/0994-rotting-oranges) |
+| [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/BhushanMalviya02/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Lifting
 |  |
@@ -674,6 +680,7 @@
 | [0200-number-of-islands](https://github.com/BhushanMalviya02/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/BhushanMalviya02/LeetCode/tree/master/0547-number-of-provinces) |
 | [0785-is-graph-bipartite](https://github.com/BhushanMalviya02/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
 | [1971-find-if-path-exists-in-graph](https://github.com/BhushanMalviya02/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
@@ -698,4 +705,5 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/BhushanMalviya02/LeetCode/tree/master/0743-network-delay-time) |
+| [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
 <!---LeetCode Topics End-->
