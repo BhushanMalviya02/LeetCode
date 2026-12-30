@@ -101,6 +101,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/BhushanMalviya02/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/BhushanMalviya02/LeetCode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/BhushanMalviya02/LeetCode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/BhushanMalviya02/LeetCode/tree/master/0127-word-ladder) |
 | [0141-linked-list-cycle](https://github.com/BhushanMalviya02/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/BhushanMalviya02/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/BhushanMalviya02/LeetCode/tree/master/0169-majority-element) |
@@ -390,6 +391,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/BhushanMalviya02/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0020-valid-parentheses](https://github.com/BhushanMalviya02/LeetCode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/BhushanMalviya02/LeetCode/tree/master/0022-generate-parentheses) |
+| [0127-word-ladder](https://github.com/BhushanMalviya02/LeetCode/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/BhushanMalviya02/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/BhushanMalviya02/LeetCode/tree/master/0242-valid-anagram) |
 | [0520-detect-capital](https://github.com/BhushanMalviya02/LeetCode/tree/master/0520-detect-capital) |
@@ -648,6 +650,7 @@
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/BhushanMalviya02/LeetCode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/BhushanMalviya02/LeetCode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0112-path-sum](https://github.com/BhushanMalviya02/LeetCode/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/BhushanMalviya02/LeetCode/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/BhushanMalviya02/LeetCode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/BhushanMalviya02/LeetCode/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/BhushanMalviya02/LeetCode/tree/master/0547-number-of-provinces) |
@@ -728,4 +731,8 @@
 |  |
 | ------- |
 | [0778-swim-in-rising-water](https://github.com/BhushanMalviya02/LeetCode/tree/master/0778-swim-in-rising-water) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/BhushanMalviya02/LeetCode/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
