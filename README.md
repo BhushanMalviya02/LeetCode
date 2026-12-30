@@ -754,4 +754,5 @@
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/BhushanMalviya02/LeetCode/tree/master/0175-combine-two-tables) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/BhushanMalviya02/LeetCode/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
