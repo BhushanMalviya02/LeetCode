@@ -110,6 +110,7 @@
 | [0242-valid-anagram](https://github.com/BhushanMalviya02/LeetCode/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/BhushanMalviya02/LeetCode/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/BhushanMalviya02/LeetCode/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/BhushanMalviya02/LeetCode/tree/master/0290-word-pattern) |
 | [0347-top-k-frequent-elements](https://github.com/BhushanMalviya02/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/BhushanMalviya02/LeetCode/tree/master/0496-next-greater-element-i) |
@@ -394,6 +395,7 @@
 | [0127-word-ladder](https://github.com/BhushanMalviya02/LeetCode/tree/master/0127-word-ladder) |
 | [0205-isomorphic-strings](https://github.com/BhushanMalviya02/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/BhushanMalviya02/LeetCode/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/BhushanMalviya02/LeetCode/tree/master/0290-word-pattern) |
 | [0520-detect-capital](https://github.com/BhushanMalviya02/LeetCode/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/BhushanMalviya02/LeetCode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0692-top-k-frequent-words](https://github.com/BhushanMalviya02/LeetCode/tree/master/0692-top-k-frequent-words) |
