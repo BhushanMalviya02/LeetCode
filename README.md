@@ -210,6 +210,7 @@
 | [0338-counting-bits](https://github.com/BhushanMalviya02/LeetCode/tree/master/0338-counting-bits) |
 | [0410-split-array-largest-sum](https://github.com/BhushanMalviya02/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/BhushanMalviya02/LeetCode/tree/master/0509-fibonacci-number) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/BhushanMalviya02/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/BhushanMalviya02/LeetCode/tree/master/0871-minimum-number-of-refueling-stops) |
 ## Stack
 |  |
@@ -341,6 +342,7 @@
 | [0743-network-delay-time](https://github.com/BhushanMalviya02/LeetCode/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/BhushanMalviya02/LeetCode/tree/master/0767-reorganize-string) |
 | [0778-swim-in-rising-water](https://github.com/BhushanMalviya02/LeetCode/tree/master/0778-swim-in-rising-water) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/BhushanMalviya02/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0871-minimum-number-of-refueling-stops](https://github.com/BhushanMalviya02/LeetCode/tree/master/0871-minimum-number-of-refueling-stops) |
 | [0973-k-closest-points-to-origin](https://github.com/BhushanMalviya02/LeetCode/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/BhushanMalviya02/LeetCode/tree/master/1046-last-stone-weight) |
@@ -604,6 +606,7 @@
 | [0743-network-delay-time](https://github.com/BhushanMalviya02/LeetCode/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/BhushanMalviya02/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/BhushanMalviya02/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/BhushanMalviya02/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0951-flip-equivalent-binary-trees](https://github.com/BhushanMalviya02/LeetCode/tree/master/0951-flip-equivalent-binary-trees) |
 | [1367-linked-list-in-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/1367-linked-list-in-binary-tree) |
 | [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
@@ -652,6 +655,7 @@
 | [0743-network-delay-time](https://github.com/BhushanMalviya02/LeetCode/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/BhushanMalviya02/LeetCode/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/BhushanMalviya02/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/BhushanMalviya02/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/BhushanMalviya02/LeetCode/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/BhushanMalviya02/LeetCode/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/BhushanMalviya02/LeetCode/tree/master/1631-path-with-minimum-effort) |
@@ -699,6 +703,7 @@
 | [0547-number-of-provinces](https://github.com/BhushanMalviya02/LeetCode/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/BhushanMalviya02/LeetCode/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/BhushanMalviya02/LeetCode/tree/master/0785-is-graph-bipartite) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/BhushanMalviya02/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1971-find-if-path-exists-in-graph](https://github.com/BhushanMalviya02/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Coloring
 |  |
@@ -712,6 +717,7 @@
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/BhushanMalviya02/LeetCode/tree/master/0743-network-delay-time) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/BhushanMalviya02/LeetCode/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
