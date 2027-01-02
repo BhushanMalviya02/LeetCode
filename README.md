@@ -124,6 +124,7 @@
 | [0859-buddy-strings](https://github.com/BhushanMalviya02/LeetCode/tree/master/0859-buddy-strings) |
 | [1122-relative-sort-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/1122-relative-sort-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/BhushanMalviya02/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/BhushanMalviya02/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/BhushanMalviya02/LeetCode/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/BhushanMalviya02/LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -412,6 +413,7 @@
 | [0917-reverse-only-letters](https://github.com/BhushanMalviya02/LeetCode/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/BhushanMalviya02/LeetCode/tree/master/0925-long-pressed-name) |
 | [1392-longest-happy-prefix](https://github.com/BhushanMalviya02/LeetCode/tree/master/1392-longest-happy-prefix) |
+| [1796-second-largest-digit-in-a-string](https://github.com/BhushanMalviya02/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/BhushanMalviya02/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/BhushanMalviya02/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2942-find-words-containing-character](https://github.com/BhushanMalviya02/LeetCode/tree/master/2942-find-words-containing-character) |
